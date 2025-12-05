@@ -1,0 +1,43 @@
+site_name: "AiSensy — Meta Refresher Kit"
+site_description: "Partner-facing wiki: WhatsApp Business Platform onboarding, templates, compliance and troubleshooting."
+site_author: "AiSensy Partner Enablement"
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.top
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - footnotes
+  - pymdownx.superfences
+  - pymdownx.details
+nav:
+  - Home: index.md
+  - Making Number Live:
+      - Making a Number Live: 04-number-activation/making-number-live.md
+      - Activation Troubleshooting: 04-number-activation/activation-troubleshooting.md
+  - Embedded Signup:
+      - Embedded Signup Errors: 05-embedded-signup/embedded-signup-errors.md
+  - Templates:
+      - Templates Guidelines: 06-templates-hsm/templates-guidelines.md
+      - Template Request & Review: 06-templates-hsm/template-request-review.md
+  - Contacts & Catalogue:
+      - Contacts Creation: 07-contacts-and-catalogue/contacts-creation.md
+      - Catalogue: 07-contacts-and-catalogue/catalogue.md
+  - Flow Builder:
+      - Flow Builder Guidance: 08-flow-builder/flow-builder-guidance.md
+      - Flow Builder Errors: 08-flow-builder/flow-builder-errors.md
+  - CTWA & Ads:
+      - CTWA Setup & Errors: 09-ctwa-ads/ctwa-setup-and-errors.md
+  - Billing:
+      - Centralized Balance Recharge: 10-billing-and-recharge/centralized-balance-recharge.md
+  - Troubleshooting:
+      - Common Issues (API & Meta): 15-troubleshooting-library/common-issues.md
+  - Onboarding:
+      - Onboarding Checklist: 11-onboarding-playbook/onboarding-checklist.md
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/your-org/aiSensy-meta-refresher-kit
